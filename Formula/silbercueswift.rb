@@ -1,13 +1,13 @@
 class Silbercueswift < Formula
   desc "The fastest MCP server for iOS development — 49 tools free, xcresult parsing, WDA automation"
   homepage "https://github.com/silbercue/SilbercueSwift"
-  version "3.6.3"
+  version "3.6.4"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/silbercue/SilbercueSwift/releases/download/v3.6.3/silbercueswift-v3.6.3-macos-arm64.tar.gz"
-      sha256 "124ba733f108d6154a8c299a91a8fc548bd1f37093b9cd9ed527233aa65fe61c"
+      url "https://github.com/silbercue/SilbercueSwift/releases/download/v3.6.4/silbercueswift-v3.6.4-macos-arm64.tar.gz"
+      sha256 "feba9db74c9927f91b3b25ed20a16d0e03a0b7de5e731ee7aaf8f670dd9a9099"
     end
   end
 
