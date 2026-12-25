@@ -6,28 +6,13 @@ class Silbercuechrome < Formula
   sha256 "e6772d61086998b1fbcdf225a6ca852d5ba7090dbf52eb7008240b66ab7098a3"
   license "MIT"
 
+  disable! date: "2026-12-25", because: "was renamed to Public Browser, which is free: https://github.com/Silbercue/public-browser"
+
   depends_on arch: :arm64
   depends_on :macos
 
   def install
     bin.install "silbercuechrome-pro" => "silbercuechrome"
-  end
-
-  def caveats
-    <<~EOS
-      SilbercueChrome launches Google Chrome via the Chrome DevTools Protocol.
-      Make sure Google Chrome is installed — auto-launch needs it at runtime.
-
-      To use with Claude Code:
-        claude mcp add --scope user silbercuechrome #{opt_bin}/silbercuechrome
-
-      IMPORTANT: After `claude mcp add`, fully quit and reopen Claude Code.
-      `/mcp reconnect` is NOT enough — Claude Code caches mcpServers at
-      session start and keeps using the old config until a full restart.
-
-      To activate Pro (purchase at https://polar.sh/silbercuechrome):
-        silbercuechrome activate <YOUR-LICENSE-KEY>
-    EOS
   end
 
   test do
