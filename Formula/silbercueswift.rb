@@ -1,5 +1,5 @@
 class Silbercueswift < Formula
-  desc "The fastest MCP server for iOS development — 49 tools free, xcresult parsing, WDA automation"
+  desc "The fastest MCP server for iOS development — 58 free tools, xcresult parsing, WDA automation"
   homepage "https://github.com/silbercue/SilbercueSwift"
   version "3.6.5"
   license "MIT"
@@ -26,9 +26,6 @@ class Silbercueswift < Formula
 
       Requirements: macOS 13+, Xcode 15+
       SilbercueWDA (UI automation) included at: #{opt_share}/silbercueswift/SilbercueWDA
-
-      Pro features (12 EUR/mo): silbercueswift activate <YOUR_KEY>
-      Get Pro: https://polar.sh/silbercueswift
     EOS
   end
 
